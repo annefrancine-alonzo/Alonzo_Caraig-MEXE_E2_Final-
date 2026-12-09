@@ -5,6 +5,9 @@
 # Bachelor of Science in Mechatronics Engineetring 
 ## Final Project in Electives 2
 
+
+<div align="justify">
+  
 ### Group Information 
 * Group Name : AC-Alonzo_Caraig
 * Members : Alonzo, Anne Francine B. (23-01520) | Caraig, Charles Edward R. (23-01535)
@@ -14,7 +17,7 @@
 ### Data Set
 * Dataset Title : Impact of Social Media on Life
 * Source (URL or reference): https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
-* Cleaned File Location (Midterm) : https://github.com/MikkoDT/MEXE_Electives_2_MEXE_4102_Midterm_Project_Data_Preprocessing_2026_2027/edit/main/Alonzo_Caraig_Impact%20of%20Social%20Media%20on%20Life/README.md
+* Cleaned File Location (Midterm): https://github.com/MikkoDT/MEXE_Electives_2_MEXE_4102_Midterm_Project_Data_Preprocessing_2026_2027/edit/main/Alonzo_Caraig_Impact%20of%20Social%20Media%20on%20Life/README.md
 * Number of rows and columns after clearing:
 
 ### The Prediction Number
