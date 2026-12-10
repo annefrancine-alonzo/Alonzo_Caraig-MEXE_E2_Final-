@@ -21,14 +21,14 @@
 * Number of rows and columns after clearing:
 
 ### The Prediction Number
-* Target columns:
-* Input columns :
-* Is this a number or a class?
+* Target column: Overall Impact 
+* Input columns : Age, Academic Leve, Daily Usage Hours, Sleep Duration, Sleep Quality, Stress Score, Mental Health Index, and GPA
+* Is this a number or a class? Class (Categorical Prediction)
   
 ### Model
-* Model used
-* Why this model fits our target columns? (2-3 sentences)
-* Feature scaling used (yes or no, and why?)
+* Model used: Multinomial Logistics Regression
+* Why this model fits our target columns? Logistic Regression is appropriate because the target variable, Overall_Impact, represents categorical outcomes rather than continuous numerical values. Multinomial Logistic Regression can classify students into Negative, Neutral, or Beneficial categories based on their social media usage, sleeping habits, mental health, and academic performance.
+* Feature scaling used (yes or no, and why?) Yes, StandardScaler is appropriate for scaling numerical input variables because they have different measurement ranges. It helps prevent variables with larger numerical scales from disproportionately influencing the model.
   
 ### Results 
 * Metrics
@@ -45,6 +45,9 @@
 * What you would need before anyone could trust this a real system?
   
 ### Key Insights 
-* 3-5 findings
+- Relationship between daily social media usage and sleep duration.
+- Association between social media usage and perceived stress.
+- Relationship between mental health indicators and overall impact.
+- Potential relationship between social media usage and academic performance.
 * 
 ### How to Run
