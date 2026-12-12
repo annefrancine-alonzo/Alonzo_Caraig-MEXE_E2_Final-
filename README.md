@@ -9,34 +9,41 @@
 <div align="justify">
   
 ### Group Information 
-* Group Name : AC-Alonzo_Caraig
-* Members : Alonzo, Anne Francine B. (23-01520) | Caraig, Charles Edward R. (23-01535)
-* Topic : Education - Impact of Social Media on Life
-* Video Link :
+* **Group Name :** AC-Alonzo_Caraig
+* **Members :** Alonzo, Anne Francine B. (23-01520) | Caraig, Charles Edward R. (23-01535)
+* **Topic :** Education - Impact of Social Media on Life
+* **Video Link :**
 
 ### Data Set
-* Dataset Title : Impact of Social Media on Life
-* Source (URL or reference): https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
-* Cleaned File Location (Midterm): https://github.com/MikkoDT/MEXE_Electives_2_MEXE_4102_Midterm_Project_Data_Preprocessing_2026_2027/edit/main/Alonzo_Caraig_Impact%20of%20Social%20Media%20on%20Life/README.md
-* Number of rows and columns after clearing:
+* **Dataset Title :** Impact of Social Media on Life
+* **Source (URL or reference) :** https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
+* **Cleaned File Location (Midterm) :** https://github.com/MikkoDT/MEXE_Electives_2_MEXE_4102_Midterm_Project_Data_Preprocessing_2026_2027/edit/main/Alonzo_Caraig_Impact%20of%20Social%20Media%20on%20Life/README.md
+* **Number of rows and columns after clearing :** Rows : 4500; Columns 23
 
 ### The Prediction Number
-* Target column: Overall Impact 
-* Input columns : Age, Academic Leve, Daily Usage Hours, Sleep Duration, Sleep Quality, Stress Score, Mental Health Index, and GPA
-* Is this a number or a class? Class (Categorical Prediction)
+* **Target column:** Overall Impact 
+* **Input columns :** Age, Academic Leve, Daily Usage Hours, Sleep Duration, Sleep Quality, Stress Score, Mental Health Index, and GPA
+* **Is this a number or a class?** Class (Categorical Prediction)
   
 ### Model
-* Model used: Multinomial Logistics Regression
-* Why this model fits our target columns? Logistic Regression is appropriate because the target variable, Overall_Impact, represents categorical outcomes rather than continuous numerical values. Multinomial Logistic Regression can classify students into Negative, Neutral, or Beneficial categories based on their social media usage, sleeping habits, mental health, and academic performance.
-* Feature scaling used (yes or no, and why?) Yes, StandardScaler is appropriate for scaling numerical input variables because they have different measurement ranges. It helps prevent variables with larger numerical scales from disproportionately influencing the model.
+* **Model used:** Multinomial Logistic Regression
+* **Why this model fits our target columns?** Logistic Regression is appropriate because the target variable, Overall_Impact, represents categorical outcomes rather than continuous numerical values. Multinomial Logistic Regression can classify students into Negative, Neutral, or Beneficial categories based on their social media usage, sleeping habits, mental health, and academic performance.
+* **Feature scaling used (yes or no, and why?)** Yes, StandardScaler is appropriate for scaling numerical input variables because they have different measurement ranges. It helps prevent variables with larger numerical scales from disproportionately influencing the model.
   
 ### Results 
-* Metrics
-* What the numbers mean our topic?
-* Image results
+* **Metrics :** Confusion Matrix
+* **What the numbers mean our topic?**
+* **Image results**
+  ![Metrics](results/metrics.png)
   
 ### Testing on new data 
 * List of new data point, the input values, the prediction and whether it makes sense.
+
+| Student | What the inputs mean | Prediction |
+|---|---|---|
+| **A – Balanced Undergrad** | 20-yr-old female undergrad, Instagram on a smartphone, 3 h/day (+0.5 h weekends), 8 h sleep of good quality (4/5), no late-night use, rarely compares herself, low stress (10/40), mental health index 85, GPA 3.6 | Beneficial |
+| **B – Heavy-use Undergrad** | 21-yr-old male undergrad, TikTok on a smartphone, 9 h/day (+3 h weekends), only 5 h poor-quality sleep (2/5), late-night use, always compares himself, high stress (30/40), mental health index 45, GPA 2.4 | Negative |
+| **C – Moderate Postgrad** | 24-yr-old non-binary postgrad, LinkedIn on a laptop, 2 h/day (+0.5 h weekends), 7 h sleep (4/5), no late-night use, sometimes compares, stress 15/40, mental health index 78, GPA 3.8 | Beneficial |
 
 ### Limitations and Responsible use 
 * What this model should not be used for?
