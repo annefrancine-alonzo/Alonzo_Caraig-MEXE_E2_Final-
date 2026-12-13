@@ -50,8 +50,11 @@
 
 ### Limitations and Responsible use 
 * What this model should not be used for?
+<br> It should not be used to determine a student's mental health, grades, discipline or labeling a real person as "Negative." It is a model trained on survey-style data, not a clinical or decision-making tool. 
 * Who could be harmed if the prediction is wrong, and how badly?
-* What is the data could make the model unfair or biased?
+<br> a student wrongly labeled Beneficial may miss support they need, and one wrongly labeled Negative could have their usage restricted unfairly. The Negative class is the smallest, so a wrong call there could hurt students badly even though the overall accuracy is high.
+* What in the data could make the model unfair or biased?
+<br> The classes are heavily imbalanced, so the model sees few Negative examples. The data may not represent all ages, courses, countries or platforms. The labels also seem to follow simple rules on usage, sleep, stress and mental health where the predicted probabilities are almost always near 0 or 1, so the model may not include real-world cause and effect.
 * What you would need before anyone could trust this a real system?
   
 ### Key Insights 
