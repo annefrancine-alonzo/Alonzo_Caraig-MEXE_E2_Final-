@@ -18,7 +18,7 @@
 * **Dataset Title :** Impact of Social Media on Life
 * **Source (URL or reference) :** https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
 * **Cleaned File Location (Midterm) :** https://github.com/MikkoDT/MEXE_Electives_2_MEXE_4102_Midterm_Project_Data_Preprocessing_2026_2027/edit/main/Alonzo_Caraig_Impact%20of%20Social%20Media%20on%20Life/README.md
-* **Number of rows and columns after clearing :** Rows : 4500; Columns 23
+* **Number of rows and columns after clearing :** Rows : 4500; Columns: 23
 
 ### The Prediction Number
 * **Target column:** Overall Impact 
