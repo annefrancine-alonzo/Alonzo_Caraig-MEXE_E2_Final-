@@ -22,7 +22,7 @@
 
 ### The Prediction Number
 * **Target column:** Overall Impact 
-* **Input columns :** Age, Academic Leve, Daily Usage Hours, Sleep Duration, Sleep Quality, Stress Score, Mental Health Index, and GPA
+* **Input columns :** Age, Academic Level, Daily Usage Hours, Sleep Duration, Sleep Quality, Stress Score, Mental Health Index, and GPA
 * **Is this a number or a class?** Class (Categorical Prediction)
   
 ### Model
