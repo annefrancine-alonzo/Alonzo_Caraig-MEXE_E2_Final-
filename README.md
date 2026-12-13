@@ -27,12 +27,15 @@
   
 ### Model
 * **Model used:** Multinomial Logistic Regression
-* **Why this model fits our target columns?** Logistic Regression is appropriate because the target variable, Overall_Impact, represents categorical outcomes rather than continuous numerical values. Multinomial Logistic Regression can classify students into Negative, Neutral, or Beneficial categories based on their social media usage, sleeping habits, mental health, and academic performance.
-* **Feature scaling used (yes or no, and why?)** Yes, StandardScaler is appropriate for scaling numerical input variables because they have different measurement ranges. It helps prevent variables with larger numerical scales from disproportionately influencing the model.
+* **Why this model fits our target columns?**
+ <br> Logistic Regression is appropriate because the target variable, Overall_Impact, represents categorical outcomes rather than continuous numerical values. Multinomial Logistic Regression can classify students into Negative, Neutral, or Beneficial categories based on their social media usage, sleeping habits, mental health, and academic performance.
+* **Feature scaling used (yes or no, and why?)**
+ <br> Yes, StandardScaler is appropriate for scaling numerical input variables because they have different measurement ranges. It helps prevent variables with larger numerical scales from disproportionately influencing the model.
   
 ### Results 
 * **Metrics :** Confusion Matrix
 * **What the numbers mean our topic?**
+ <br> Rows are the actual impact and columns are the predicted impact (Negative, Neutral, Beneficial). The diagonal (31, 112, 749) are the correct predictions,  where social media has a negative (31), neutral (112), and beneficial (749) impact on students' lives, together that is 892 of 900 (99.1%). The only errors are 8 borderline cases, where 5 Neutral predicted as Beneficial, 2 Beneficial predicted as Neutral, and 1 Neutral predicted as Negative.
 * **Image results**
   ![Metrics](results/metrics.png)
   
